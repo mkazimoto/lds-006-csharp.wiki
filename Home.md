@@ -7,4 +7,5 @@ WinForms C# Visual Interface for the LDS-006 Lidar.
 ![1702083620622](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/e905b373-785f-448d-82c8-fe214f67a491)
 
 Pinout:
+
 ![pinout](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/536bde9e-e21b-4836-8362-2dc5ef7c8a1b)
