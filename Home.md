@@ -18,7 +18,7 @@ Pinout:
 
 ![pinout](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/536bde9e-e21b-4836-8362-2dc5ef7c8a1b)
 
-Standoff printer 3D:
+Standoff spacer (printer 3D):
 https://www.thingiverse.com/thing:2367802
 
 Code based: 
