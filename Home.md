@@ -8,7 +8,9 @@ Lidar LDS-006 (low-cost) from aliexpresss:
 ![1702084109315](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/4956fa52-c51e-4123-89a1-a2ef4f76bb68)
 
 FTDI for comunication serial:
+
 ![ftdi](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/a97933e2-e9bc-4641-9eb7-036c503d047d)
+
 
 ![1702083620622](https://github.com/mkazimoto/lds-006-csharp/assets/5958365/e905b373-785f-448d-82c8-fe214f67a491)
 
